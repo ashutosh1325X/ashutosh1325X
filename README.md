@@ -2,7 +2,7 @@
 
 ### 🔭 I’m currently working on React and Springboot
 
-### 💬 Ask me about database, LLM, or AI
+### 💬 Ask me about react, springboot, or database
 
 ### 📫 Reach me on [LinkedIn](www.linkedin.com/in/ashutosh-kumar-singh-9846731b1)
 
