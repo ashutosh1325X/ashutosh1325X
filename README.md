@@ -6,18 +6,6 @@
 
 ### 📫 Reach me on [LinkedIn](www.linkedin.com/in/ashutosh-kumar-singh-9846731b1)
 
-## Skills Learned:
-
-[Python](https://github.com/ashutosh1325X)
-[LLM](https://github.com/ashutosh1325X)
-[AI](https://github.com/ashutosh1325X)
-[ML](https://github.com/ashutosh1325X)
-[Pandas](https://github.com/ashutosh1325X)
-[Flask](https://github.com/ashutosh1325X)
-[MySQL](https://github.com/ashutosh1325X)
-[HTML](https://github.com/ashutosh1325X)
-[CSS](https://github.com/ashutosh1325X)
-
 
 ## Git Stats:
 
